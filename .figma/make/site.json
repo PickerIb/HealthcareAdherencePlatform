@@ -1,0 +1,10 @@
+{
+  "description": "Helps Rwanda healthcare teams track medication and vaccination adherence, predict patient risks, prioritize appointments, and send timely reminders.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
